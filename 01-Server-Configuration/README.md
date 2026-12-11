@@ -34,7 +34,7 @@ Allocated memory and storage resources and configured
 an internal network to provide an isolated environment
 for enterprise infrastructure simulations.
 
-![Virtual Machine Configuration](1-VM.png)
+![Virtual Machine Configuration](1-Virtual-Machine.png)
 
 ## 2. Server Manager Dashboard
 
